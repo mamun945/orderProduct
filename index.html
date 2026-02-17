@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://kit.fontawesome.com/4f7aa5bbf1.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <title>Product Order</title>
+    <style>
+       .decorate{
+         font-size: 12px;
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+         margin-top:10px;
+         border:1px solid black;
+         padding: 10px;
+         border-radius: 5px;
+         box-shadow: 0px 0px 2px 2px rgba(0,0,0,0.5);
+         margin-bottom:10px;
+       } 
+    .btn{
+        border: 1px solid black;
+        padding:4px 8px;
+        cursor:pointer;
+        border-radius: 5px;
+    }
+    </style>
+</head>
+<body class="font-[Inter] relative">
+  <header class="bg-black">
+    <nav class="p-[20px] bg-[black] flex justify-between container mx-auto">
+        <h2 class="text-2xl font-bold bg-linear-to-br from-[#e79005] to-[#0202efbf] bg-clip-text text-transparent">Fokira Shop</h2>
+        <ul class="flex gap-[40px] items-center">
+            <li><a href="" class="text-xl text-white">Home</a></li>
+            <li><a href="" class="text-xl text-white">About</a></li>
+            <li><a href="" class="text-xl text-white">product</a></li>
+            <li class="shopping-count relative cursor-pointer"><a class="text-xl text-white"><i class="fa-solid fa-cart-arrow-down"></i></a>
+              <h2 class="quantity-count absolute left-[8px] bottom-[10px] text-[red]">0</h2></li>
+        </ul>
+    </nav>
+  </header>
+  <main>
+    <!-- banner section  -->
+    <section class="hero flex container mx-auto flex-col  md:flex-row items-center gap-[60px] mt-[50px]">
+     <div class="img-secttion basis-[50%] relative">
+        <div class="circle bg-teal-100 rounded-full absolute h-[250px] w-[250px] z-[-10] left-[50%] top-[50%] -translate-x-[50%] -translate-y-[50%]"></div>
+            <img src="./images/bag.png" class="h-[300px] w-auto -rotate-[30deg]" alt="">
+     </div>
+     <div class="text-section space-y-[15px] max-md:text-center">
+        <h3 class="text-[12px] text-teal-500" style="letter-spacing:5px;">MODERN LEATHER</h3>
+        <h1 class="font-bold text-3xl">Designed for <span class="text-teal-500">Distinction</span> <br> Built for Life</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum sapiente, consequatur aut quas delectus tempora pariatur perspiciatis doloribus odit dicta.</p>
+        <button class="py-[8px] px-[20px] border-1 border-teal-500 rounded-[50px] text-teal-500 font-semibold cursor-pointer">Explore More Products</button>
+     </div>
+    </section>
+
+     <!-- product section -->
+      <section class="mt-[80px] container mx-auto">
+       <div class="cards grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-[15px]">
+           <div class="card cursor-pointer border border-teal-500 p-[10px] space-y-[10px] text-center rounded-[10px] shadow-2xl shadow-yellow-100 bg-[#80808060]">
+            <div class="image">
+                <img src="./images/product1 (1).jpg" class="h-[200px] w-[100%]" alt="">
+            </div>
+            <div class="card-text">
+                <h1 class="product-name text-xl font-bold">Water Battle</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe sint, reiciendis mollitia eligendi atque quae delectus quo cupiditate eum</p>
+                <div class="button flex justify-around items-center">
+                 <button class="product-btn border cursor-pointer py-[8px] px-[15px] rounded-[5px] ">AddToCard</button>
+                 <h3 class="price">350</h3>
+                </div>
+            </div>
+           </div>
+
+           <div class="card border border-teal-500 p-[10px] space-y-[10px] text-center rounded-[10px] shadow-2xl shadow-yellow-100 bg-[#80808060]">
+            <div class="image">
+                <img src="./images/product2 (10).jpg" class="h-[200px] w-[100%]" alt="">
+            </div>
+            <div class="card-text">
+                <h1 class="product-name text-xl font-bold">Sun gluss</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe sint, reiciendis mollitia eligendi atque quae delectus quo cupiditate eum</p>
+                <div class="button flex justify-around items-center">
+                 <button class="product-btn border cursor-pointer py-[8px] px-[15px] rounded-[5px] ">AddToCard</button>
+                 <h3 class="price">400 </h3>
+                </div>
+            </div>
+           </div>
+
+           <div class="card border cursor-pointer border-teal-500 p-[10px] space-y-[10px] text-center rounded-[10px] shadow-2xl shadow-yellow-100 bg-[#80808060]">
+            <div class="image">
+                <img src="./images/product1 (3).jpg" class="h-[200px] w-[100%]" alt="">
+            </div>
+            <div class="card-text">
+                <h1 class="product-name text-xl font-bold">Perfume</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe sint, reiciendis mollitia eligendi atque quae delectus quo cupiditate eum</p>
+                <div class="button flex justify-around items-center">
+                 <button class="product-btn border cursor-pointer py-[8px] px-[15px] rounded-[5px] ">AddToCard</button>
+                 <h3 class="price">800</h3>
+                </div>
+            </div>
+           </div>
+
+           <div class="card border cursor-pointer border-teal-500 p-[10px] space-y-[10px] text-center rounded-[10px] shadow-2xl shadow-yellow-100 bg-[#80808060]">
+            <div class="image">
+                <img src="./images/product1 (2).jpg" class="h-[200px] w-[100%]" alt="">
+            </div>
+            <div class="card-text">
+                <h1 class="product-name text-xl font-bold">Shooe</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe sint, reiciendis mollitia eligendi atque quae delectus quo cupiditate eum</p>
+                <div class="button flex justify-around items-center">
+                 <button class="product-btn border cursor-pointer py-[8px] px-[15px] rounded-[5px] ">AddToCard</button>
+                 <h3 class="price">2200 </h3>
+                </div>
+            </div>
+           </div>
+
+           <div class="card border cursor-pointer border-teal-500 p-[10px] space-y-[10px] text-center rounded-[10px] shadow-2xl shadow-yellow-100 bg-[#80808060]">
+            <div class="image">
+                <img src="./images/product2 (1).jpg" class="h-[200px] w-[100%]" alt="">
+            </div>
+            <div class="card-text">
+                <h1 class="product-name text-xl font-bold">Watch</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe sint, reiciendis mollitia eligendi atque quae delectus quo cupiditate eum</p>
+                <div class="button flex justify-around items-center">
+                 <button class="product-btn border cursor-pointer py-[8px] px-[15px] rounded-[5px] ">AddToCard</button>
+                 <h3 class="price">900</h3>
+                </div>
+            </div>
+           </div>
+
+           <div class="card border cursor-pointer border-teal-500 p-[10px] space-y-[10px] text-center rounded-[10px] shadow-2xl shadow-yellow-100 bg-[#80808060]">
+            <div class="image">
+                <img src="./images/product2 (2).jpg" class="h-[200px] w-[100%]" alt="">
+            </div>
+            <div class="card-text">
+                <h1 class="product-name text-xl font-bold">Makup Box</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe sint, reiciendis mollitia eligendi atque quae delectus quo cupiditate eum</p>
+                <div class="button flex justify-around items-center">
+                 <button class="product-btn border cursor-pointer py-[8px] px-[15px] rounded-[5px] ">AddToCard</button>
+                 <h3 class="price">2000</h3>
+                </div>
+            </div>
+           </div>
+
+           <div class="card border cursor-pointer border-teal-500 p-[10px] space-y-[10px] text-center rounded-[10px] shadow-2xl shadow-yellow-100 bg-[#80808060]">
+            <div class="image">
+                <img src="./images/product2 (3).jpg" class="h-[200px] w-[100%]" alt="">
+            </div>
+            <div class="card-text">
+                <h1 class="product-name text-xl font-bold">Lipstic</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe sint, reiciendis mollitia eligendi atque quae delectus quo cupiditate eum</p>
+                <div class="button flex justify-around items-center">
+                 <button class="product-btn border cursor-pointer py-[8px] px-[15px] rounded-[5px] ">AddToCard</button>
+                 <h3 class="price">200</h3>
+                </div>
+            </div>
+           </div>
+
+           <div class="card border cursor-pointer border-teal-500 p-[10px] space-y-[10px] text-center rounded-[10px] shadow-2xl shadow-yellow-100 bg-[#80808060]">
+            <div class="image">
+                <img src="./images/product2 (4).jpg" class="h-[200px] w-[100%]" alt="">
+            </div>
+            <div class="card-text">
+                <h1 class="product-name text-xl font-bold">Zell</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe sint, reiciendis mollitia eligendi atque quae delectus quo cupiditate eum</p>
+                <div class="button flex justify-around items-center">
+                 <button class="product-btn border cursor-pointer py-[8px] px-[15px] rounded-[5px] ">AddToCard</button>
+                 <h3 class="price">900</h3>
+                </div>
+            </div>
+           </div>
+
+           <div class="card border cursor-pointer border-teal-500 p-[10px] space-y-[10px] text-center rounded-[10px] shadow-2xl shadow-yellow-100 bg-[#80808060]">
+            <div class="image">
+                <img src="./images/product2 (5).jpg" class="h-[200px] w-[100%]" alt="">
+            </div>
+            <div class="card-text">
+                <h1 class="product-name text-xl font-bold">Headphone</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe sint, reiciendis mollitia eligendi atque quae delectus quo cupiditate eum</p>
+                <div class="button flex justify-around items-center">
+                 <button class="product-btn border cursor-pointer py-[8px] px-[15px] rounded-[5px] ">AddToCard</button>
+                 <h3 class="price">3200</h3>
+                </div>
+            </div>
+           </div>
+
+           <div class="card border cursor-pointer border-teal-500 p-[10px] space-y-[10px] text-center rounded-[10px] shadow-2xl shadow-yellow-100 bg-[#80808060]">
+            <div class="image">
+                <img src="./images/product2 (6).jpg" class="h-[200px] w-[100%]" alt="">
+            </div>
+            <div class="card-text">
+                <h1 class="product-name text-xl font-bold">makup Color</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe sint, reiciendis mollitia eligendi atque quae delectus quo cupiditate eum</p>
+                <div class="button flex justify-around items-center">
+                 <button class="product-btn border cursor-pointer py-[8px] px-[15px] rounded-[5px] ">AddToCard</button>
+                 <h3 class="price">3300</h3>
+                </div>
+            </div>
+           </div>
+
+           <div class="card border cursor-pointer border-teal-500 p-[10px] space-y-[10px] text-center rounded-[10px] shadow-2xl shadow-yellow-100 bg-[#80808060]">
+            <div class="image">
+                <img src="./images/product2 (7).jpg" class="h-[200px] w-[100%]" alt="">
+            </div>
+            <div class="card-text">
+                <h1 class="product-name text-xl font-bold">PerfumeBox</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe sint, reiciendis mollitia eligendi atque quae delectus quo cupiditate eum</p>
+                <div class="button flex justify-around items-center">
+                 <button class="product-btn border cursor-pointer py-[8px] px-[15px] rounded-[5px] ">AddToCard</button>
+                 <h3 class="price">400</h3>
+                </div>
+            </div>
+           </div>
+
+           <div class="card border cursor-pointer border-teal-500 p-[10px] space-y-[10px] text-center rounded-[10px] shadow-2xl shadow-yellow-100 bg-[#80808060]">
+            <div class="image">
+                <img src="./images/product2 (8).jpg" class="h-[200px] w-[100%]" alt="">
+            </div>
+            <div class="card-text">
+                <h1 class="product-name text-xl font-bold">ScreenLotion</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe sint, reiciendis mollitia eligendi atque quae delectus quo cupiditate eum</p>
+                <div class="button flex justify-around items-center">
+                 <button class="product-btn border cursor-pointer py-[8px] px-[15px] rounded-[5px] ">AddToCard</button>
+                 <h3 class="price">900</h3>
+                </div>
+            </div>
+           </div>
+       </div>
+    </section>
+  </main>
+      <!-- order product -->
+       <section class="shopping-Cart absolute bg-teal-500 min-h-[100px] min-w-[400px] md:w-[50%] left-[50%] -translate-x-[50%] top-18 px-4" style="display:none;" >
+         <div class="cross-mark text-center cursor-pointer">
+            <i id="cross" class="fa-solid fa-xmark"></i>
+         </div>
+          <div class="flex items-center justify-between">
+                <p class="text-[10px]">productName</p>
+                <p class="text-[10px]">prodcutPrice</p>
+                <p class="text-[10px]">productquantity</p>
+                <p class="text-[10px]">remove</p>
+
+            </div> 
+          <div class="main-div">
+            
+          </div>
+          <div class="flex justify-between items-center text-[12px]">
+           <div class="text-center">
+            <h2>Total Price</h2>
+            <h2 class=""><span class="totalPrice"></span>Tk</h2>
+           </div> 
+            <div class="text-center">
+              <h2>Total Items</h2>
+              <h2 class="total-items"></h2>
+            </div>
+          </div>
+      </section>
+  <footer></footer>
+
+  <script>
+   let buttons = document.querySelectorAll('.product-btn');
+   let mainDiv = document.querySelector('.main-div');
+   let totalP = document.querySelector('.totalPrice');
+   let totalim = document.querySelector('.total-items');
+   let pcounter = document.querySelector('.quantity-count');
+   let productArray = [];
+    buttons.forEach( value =>{
+      value.addEventListener('click', (event)=>{
+        let parent = event.target.parentNode.parentNode;
+        let productName = parent.querySelector('.product-name').innerText;
+        let productPrice = parent.querySelector('.price').innerText;
+        let object = {
+            name:productName,
+            price:productPrice,
+            quantity:1
+        }
+       productFunc(object);
+      })
+    })
+
+    function productFunc(object){
+       let found = productArray.find( value => value.name === object.name);
+       if(found){
+        found.quantity++;
+       }else{
+        productArray.push(object);
+       }
+     updatePrice();
+    }
+
+    function updatePrice(){
+        mainDiv.innerHTML = '';
+        let totalPrice = 0;
+        let totalItems = 0;
+       productArray.forEach( value =>{
+         totalPrice += value.price * value.quantity;
+         totalItems += value.quantity;
+        let div = document.createElement('div');
+         div.classList.add('decorate');
+        div.innerHTML =`
+        <p>${value.name}</p> 
+        <p> ${value.price}</p> 
+        <p> ${value.quantity}</p>
+        <button class="btn">remove<button/>
+        `;
+    mainDiv.appendChild(div);
+    })
+     totalP.innerText = totalPrice;
+    totalim.innerText = totalItems;
+    pcounter.innerText = totalItems;
+};
+
+
+
+ 
+    // order page open and close
+
+    let shoppingCount = document.querySelector('.shopping-count');
+    let shoppingCart = document.querySelector('.shopping-Cart');
+    let cross = document.querySelector('#cross');
+
+     shoppingCount.addEventListener('click', function(){
+        if(shoppingCart.style.display = 'none'){
+            shoppingCart.style.display = 'block';
+        };
+     });
+    
+     cross.addEventListener('click', function(){
+        shoppingCart.style.display = 'none';
+     })
+     
+  </script>
+</body>
+</html>
